@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BirthYear Calculation</title>
+</head>
+<body>
+    <form onsubmit="calculateYEAR(); return false;">
+<label for="currentyear">Current Year:</label>
+<input type="number" name="CurrentYear" id="currentyear" placeholder="Enter Year here"/>
+<br>
+<label for="age">current Age:</label>
+<input type="number" name="currentAge" id="age" placeholder="Enter Age here"/><br>
+<br>
+<button type="submit">Clicke me</button>
+</form>
+<div></div>
+<!--javascript-->
+<script>
+function calculateYEAR(){
+// getElements using dom
+let year=document.querySelector("#currentyear");
+let age =document.querySelector("#age");
+//getValues
+let yearVal=year.value;
+let ageVal=age.value;
+//type casting
+yearVal=Number(yearVal);
+ageVal=Number(ageVal);
+//calculation
+let Birthyear=yearVal-ageVal;
+
+let div=document.querySelector("div");
+div.innerText="BirthYera is = " + Birthyear;
+console.log(typeof yearVal,typeof ageVal);
+}
+</script>
+</body>
+</html>
